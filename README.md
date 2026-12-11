@@ -1,4 +1,4 @@
-# Context: MeteorMath
+# MeteorMath by ACGAO
 
 <img src="assets/meteormath-icon.png" alt="MeteorMath app icon" width="96" align="right">
 
